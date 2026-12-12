@@ -1,0 +1,4 @@
+/bin/
+/dist/
+/traefik-certs-dumper
+/deploy/local/
